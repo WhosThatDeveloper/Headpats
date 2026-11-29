@@ -1,5 +1,9 @@
 # Headpats
 
+[![Modrinth](https://img.shields.io/modrinth/dt/headpats-mod?logo=modrinth&label=Modrinth&color=00AF5C)](https://modrinth.com/mod/headpats-mod) [![GitHub release](https://img.shields.io/github/v/release/WhosThatDeveloper/Headpats?logo=github)](https://github.com/WhosThatDeveloper/Headpats/releases/latest)
+
+**Download:** [Modrinth](https://modrinth.com/mod/headpats-mod) · [GitHub releases](https://github.com/WhosThatDeveloper/Headpats/releases/latest)
+
 Pet your Pokémon. Right-click your own sent-out Pokémon with an empty hand. Hearts pop out, it hops and looks at you, it says something that fits its nature, and it gains a little friendship.
 
 ![Petting a Pikachu in Pixelmon and in Cobblemon: hearts pop out on every pat](docs/hero.gif)

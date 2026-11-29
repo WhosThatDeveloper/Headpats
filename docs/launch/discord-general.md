@@ -15,5 +15,6 @@ It never steals a click the Pokémon mod uses: Cobblemon's interaction wheel, Pi
 **One jar** for Minecraft 1.21.1: Pixelmon or Cobblemon on NeoForge, and Cobblemon on Fabric. **Server-side only**: players don't install anything. Fully configurable, with permission nodes (LuckPerms-friendly) and editable messages.
 
 Free and open source (MPL-2.0): https://github.com/WhosThatDeveloper/Headpats
+Download on Modrinth: https://modrinth.com/mod/headpats-mod
 
 *Unofficial fan-made addon, not affiliated with Pixelmon, Cobblemon, Nintendo, Game Freak or The Pokémon Company.*

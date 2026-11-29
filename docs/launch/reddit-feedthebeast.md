@@ -17,4 +17,6 @@ Some technical details for pack makers:
 
 Source and jar (MPL-2.0): https://github.com/WhosThatDeveloper/Headpats
 
+Modrinth: https://modrinth.com/mod/headpats-mod
+
 Unofficial fan-made addon, not affiliated with Pixelmon, Cobblemon, Nintendo, Game Freak or The Pokémon Company.

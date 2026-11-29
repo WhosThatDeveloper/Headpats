@@ -18,4 +18,6 @@ It's server-side only, so players install nothing. There's a config for everythi
 
 GitHub (MPL-2.0, jar on the releases page): https://github.com/WhosThatDeveloper/Headpats
 
+Modrinth: https://modrinth.com/mod/headpats-mod
+
 Unofficial fan-made addon, not affiliated with the Pixelmon team, Nintendo, Game Freak or The Pokémon Company.

@@ -15,5 +15,6 @@ Sneak + right-click still opens Cobblemon's interaction wheel, as before. Headpa
 Works on **Fabric and NeoForge**, Minecraft 1.21.1, Cobblemon 1.8+. **Server-side only**: players don't install anything. Configurable, with permission nodes (LuckPerms-friendly) and editable messages.
 
 Free and open source (MPL-2.0): https://github.com/WhosThatDeveloper/Headpats
+Download on Modrinth: https://modrinth.com/mod/headpats-mod
 
 *Unofficial fan-made addon, not affiliated with Cobblemon, Nintendo, Game Freak or The Pokémon Company.*

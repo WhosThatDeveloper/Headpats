@@ -18,4 +18,6 @@ It's server-side only: drop it in the server's mods folder and players install n
 
 GitHub (MPL-2.0, jar on the releases page): https://github.com/WhosThatDeveloper/Headpats
 
+Modrinth: https://modrinth.com/mod/headpats-mod
+
 Unofficial fan-made addon, not affiliated with the Cobblemon team, Nintendo, Game Freak or The Pokémon Company.

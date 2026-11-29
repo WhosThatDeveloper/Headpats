@@ -14,7 +14,7 @@
 - NeoForge: Pixelmon 9.4.2+ *or* Cobblemon 1.8+ (both optional, one is needed), plus Kotlin for Forge with Cobblemon.
 - Fabric: Fabric API and Cobblemon 1.8+ (required).
 
-**Licence:** MPL-2.0. **Source:** https://github.com/WhosThatDeveloper/Headpats
+**Licence:** MPL-2.0. **Source:** https://github.com/WhosThatDeveloper/Headpats. **Modrinth:** https://modrinth.com/mod/headpats-mod (slug `headpats-mod`, because `headpats` is taken by an unrelated mod).
 
 ---
 
